@@ -52,7 +52,7 @@
 .quick-btn { background: transparent; border-color: var(--line); color: var(--text); }
 .quick-btn i { color: var(--price); }
 
-.bar { background: color-mix(in srgb, var(--bg) 94%, transparent); }
+.bar { background: var(--bg); background: color-mix(in srgb, var(--bg) 94%, transparent); }
 .search { background: var(--card); }
 .cat-title { font-weight: 700; font-size: 2.1rem; letter-spacing: 0.02em; text-transform: uppercase; color: var(--price); }
 .tabs a { text-transform: uppercase; letter-spacing: 0.04em; }
